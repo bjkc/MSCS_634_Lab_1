@@ -1,4 +1,4 @@
-# MSCS 634: Data Science Lab Assignment 1
+# MSCS 634: Lab 1
 
 ## Project Purpose
 The primary purpose of this lab was to implement core data science workflows using a Python-based interactive notebook. The tasks covered end-to-end data pipelines, including custom dataset construction, exploratory data visualizations, rule-based missing value imputation, algorithmic outlier trimming via the Interquartile Range (IQR) method, data dimensionality reduction, and fundamental statistical metrics mapping.
